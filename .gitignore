@@ -1,0 +1,7 @@
+﻿/target/
+**/target/
+*.log
+victory.toml
+/GameDump/
+/Games/
+game_scarlett_master.exe
